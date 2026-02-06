@@ -1,0 +1,14 @@
+.event-card {
+  width: 100%;
+}
+
+.event-img {
+  height: 260px;
+  object-fit: cover;
+}
+
+.sold-out {
+  color: red;
+  font-weight: bold;
+  text-align: center;
+}
